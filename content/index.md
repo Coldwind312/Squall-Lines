@@ -18,9 +18,9 @@ So when I discovered the notion of digital gardens it felt a little more plausib
 
 I’m likely to talk about stuff like gaming (the particular types of video games I like, at least, which are things like *Elite Dangerous*, *Microsoft Flight Simulator 2024*, *Dyson Sphere Program*, *Potion Craft* and *Diablo 4*, among others); probably some stuff about paganism—my type of paganism, at least—and the paranormal, which is a strong interest of mine even though I’m sceptical to the point of cynicism and honestly wish I wasn't.
 
-Perhaps a bit about films and books and TV that I like, some mentions of music… That kind of stuff. There’s also, probably, I’m afraid, going to be politics. Here and there. [[the-gloomy-dungeon-of-politics|HERE]], specifically. I do tend to get tetchy about a lot of stuff that goes on, and sometimes you just need to talk about these things on an obscure site that nobody, bar people I *actually compel* to go look at it, will ever see.
+Perhaps a bit about films and books and TV that I like, some mentions of music… That kind of stuff. There’s also, probably, I’m afraid, going to be politics. Here and there. I do tend to get tetchy about a lot of stuff that goes on, and sometimes you just need to talk about these things on an obscure site that nobody, bar people I *actually compel* to go look at it, will ever see. So if you’re one of those people and you feel so compelled, you can always go expose yourself (steady) to my [[tetchytetchy|Tetchy and Cynical Grumbling]]. 
 
-What you might not find a lot of around here is pictures. Or, when you do see them, they’re likely to be tiny and grainy as hell, and this is basically just because I’m hosting this on GitHub and I only get about a gigabyte. Which is plenty for text, but not so much if I start putting Big Huge Pics on here.
+What you might not find a lot of around here is pictures. Or, when you do see them, they’re likely to be tiny and grainy as hell, and this is basically just because I’m hosting this on GitHub and I only get a li’l bitty bit of space. Plenty for text, you’ll be sorry to learn, but not so much if I start putting Big Huge Pics on here.
 
 Anyway, welcome, and make yourself at home.
 
