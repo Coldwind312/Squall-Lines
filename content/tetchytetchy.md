@@ -3,7 +3,7 @@ title: Tetchy and Cynical Grumbling
 ---
 There is a reason I play a dark elf, or the nearest available character type, in absolutely every role-playing game I encounter.
 
-![My drow (dark elf) character in Balder’s Gate III. I’ve reduced the image quality BG3 doesn’t actually look like this.](Squall-Lines/Images/RedDrow.webp)
+![My drow (dark elf) character in Balder’s Gate III. I’ve reduced the image quality BG3 doesn’t actually look like this.](Images/RedDrow.webp)
 
 I am unappealingly drow-hearted; though I do like to think I’ve left the *worst* of Menzoberranzan behind me.
 
