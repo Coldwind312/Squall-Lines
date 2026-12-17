@@ -15,4 +15,4 @@ There are lots more of these around. IDR Labs alone has hundreds of them. I’ll
 
 For now, though, these should give you a pretty decent idea where my politics lie.
 
-**[[Backups/index|HOME]]**
+**[[index|HOME]]**
