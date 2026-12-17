@@ -11,3 +11,5 @@ I am unappealingly drow-hearted; though I do like to think I’ve left the *wors
 >– Gytha Ogg on Esme Weatherwax; *Witches Abroad*, by Terry Pratchett
 
 Anyway, you're lucky for the moment because this is a work in progress, and I haven't ported any posts in here yet, or written new ones. I will try to remedy this in the near future, I'm sorry to say.
+
+[[index|HOME]]
