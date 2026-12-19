@@ -3,7 +3,7 @@ title: The Querularium
 ---
 There is a reason I play a dark elf, or the nearest available character type, in absolutely every role-playing game I encounter.
 
-![My drow (dark elf) character in Balder’s Gate III. I’ve reduced the image quality BG3 doesn’t actually look like this.](Images/RedDrow.webp)
+![One of my several Drow characters in Baldur's Gate 3, in moody red lighting.](images/RedDrow.jpg)
 
 I am unappealingly drow-hearted; though I do like to think I’ve left the *worst* of Menzoberranzan behind me.
 

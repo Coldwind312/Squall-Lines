@@ -1,7 +1,7 @@
 ---
 title: Welcome to Squall Lines
 ---
-![A roughly painted picture of a wide sandy beach, with towering white and grey clouds against a deep blue sky.](./Images/BeachClouds.webp)
+![A roughly painted picture of a wide sandy beach, with towering white and grey clouds against a deep blue sky.](Images/BeachClouds.webp)
 
 
 - - -
@@ -24,5 +24,4 @@ What you might not find a lot of around here is pictures. Or at least, when you 
 
 Anyway, welcome, and make yourself at home.
 
-- - -
 [^1]: Give. It’s definitely give.
