@@ -1,5 +1,6 @@
 ---
 title: "Funding the BBC: A Muddled Mess of Feelings"
+socialImage: '"Images/blogpix/reddwarftrio.jpg"'
 ---
 *18 December 2026 / 15 days before the Kalends of January, 2779*
 
