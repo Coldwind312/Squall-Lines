@@ -20,9 +20,9 @@ I’m likely to talk about stuff like gaming (the particular types of video game
 
 Perhaps a bit about films and books and TV that I like, some mentions of music… That kind of stuff. There’s also, probably, I’m afraid, going to be politics. Here and there. I do tend to get tetchy about a lot of stuff that goes on, and sometimes you just need to talk about these things on an obscure site that nobody, bar people I *actually compel* to go look at it, will ever see. So if you’re one of those people and you feel so compelled, you can always go expose yourself (steady) to my [[tetchytetchy|Tetchy and Cynical Grumbling]]. Or if you just want a quick glance at my politics, you can click [[my-pols|HERE]] for some colourful graphs that’ll show you exactly who gets angriest at me on social media (hint: it’s the people with political views in opposition to mine; and people with political views that match mine but who consider me a hopeless centrist).
 
-What you might not find a lot of around here is pictures. Or, when you do see them, they’re likely to be tiny and grainy as hell, and this is basically just because I’m hosting this on GitHub and I only get a li’l bitty bit of space. Plenty for text, you’ll be sorry to learn, but not so much if I start putting Big Huge Pics on here.
+What you might not find a lot of around here is pictures. Or at least, when you do see them, they’re likely to be tiny and grainy as hell, and maybe with a highly limited colour palette. This is basically just because I’m hosting this on GitHub and I haven’t gauged how much space I can take up yet. Undoubtedly there’s plenty for text, you’ll be sorry to learn, but maybe not so much if I start putting Big Huge Pics on here. No 98-megabyte full-resolution *Elite Dangerous* screenshots in BMP format, I’m afraid.
 
 Anyway, welcome, and make yourself at home.
 
 - - -
-[^1]: Give.
+[^1]: Give. It’s definitely give.
