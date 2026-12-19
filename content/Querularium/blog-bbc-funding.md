@@ -65,5 +65,5 @@ Anyway, sorry, *Red Dwarf*. But let’s be honest, your pre-Dave days were your 
 [^3]: The TV channel ‘Dave’, that is, which took over *Red Dwarf* after around season… seven…ish? Not Dave Lister. It wouldn’t have been much good without one of the central characters, would it?
 
 - - -
-[[the-bloggery|Back to the Bloggery]]
+[[querularium|Back to the Querularium]]
 [[index|HOME]]

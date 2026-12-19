@@ -1,5 +1,5 @@
 ---
-title: "The Bloggery: Tetchy and Cynical Grumbling"
+title: The Querularium
 ---
 There is a reason I play a dark elf, or the nearest available character type, in absolutely every role-playing game I encounter.
 
