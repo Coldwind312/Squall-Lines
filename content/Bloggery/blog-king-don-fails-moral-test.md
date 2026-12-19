@@ -16,5 +16,5 @@ Someone like Donald - a criminal, a gangster, a fraud, an abuser - he has a lot 
 (Besides, on a more general note, no nation whose leader has the right to personally veto legislation formulated by its elected Congress or Parliament can call itself a democracy. That is a monarchical power and has no place in such a society.)
 
 - - -
-[[tetchytetchy|Back to the Bloggery]]
+[[the-bloggery|Back to the Bloggery]]
 [[index|HOME]]

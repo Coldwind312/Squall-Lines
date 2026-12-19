@@ -1,5 +1,5 @@
 ---
-title: Tetchy and Cynical Grumbling
+title: "The Bloggery: Tetchy and Cynical Grumbling"
 ---
 There is a reason I play a dark elf, or the nearest available character type, in absolutely every role-playing game I encounter.
 
@@ -13,5 +13,6 @@ I am unappealingly drow-hearted; though I do like to think I’ve left the *wors
 Anyway, you're lucky for the moment because this is a work in progress, and I haven't ported any posts in here yet, or written many new ones. I will try to remedy this in the near future, I'm sorry to say.
 
 2026-12-17: [[blog-king-don-fails-moral-test|King Donald Fails (Another) Moral Test]]
+2026-12-18: [[blog-bbc-funding|Funding the BBC: A Muddled Mess of Feelings]]
 
 [[index|HOME]]
